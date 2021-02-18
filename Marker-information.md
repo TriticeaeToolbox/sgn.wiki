@@ -10,6 +10,7 @@
 * Protocols (genotype experiments)
 * Publication
 * Primers
+* Haplotag info
 
 Haplotag – group of variants that occur at same location
 This is useful when there is no reference genome available
@@ -17,6 +18,8 @@ This is useful when there is no reference genome available
 [marker with haplotag information](https://triticeaetoolbox.org/oat/view.php?table=markers&uid=760579)
 
 [Haplotag page](https://triticeaetoolbox.org/oat/genotyping/showpassport.php?name=avgbs_cluster_48227)
+
+create table of with each protocol
 
 # What we can link to:
 
