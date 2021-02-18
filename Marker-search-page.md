@@ -6,3 +6,6 @@ Search markers in nd_protocolprop table
 1. no Cview but we could link to JBrowse
 2. if you specify genotype protocol the search response is less than 1sec
 3. without specifying protocol the search takes 15sec
+
+Should we generate new links using protocol?
+Do we need a detail page or just link from here?
