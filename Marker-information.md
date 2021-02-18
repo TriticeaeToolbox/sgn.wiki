@@ -28,7 +28,7 @@ Genetic Variation
 1. Variant Effect Predictor (VEP)
 
 Linked through gene annotation
-1. Gene function, protein
+1. Gene function, protein (pangenome)
 2. Gene expression
 3. KnetMiner
 4. Plant Compara (Gene tree, Orthologues, Paralogues, Homoeologues)
